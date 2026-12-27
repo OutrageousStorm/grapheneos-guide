@@ -26,8 +26,8 @@ GrapheneOS is a privacy-focused Android fork developed by Daniel Micay and contr
 
 | Device | Codename | Status |
 |--------|----------|--------|
-| Pixel 6 | oriole | ✅ Supported |
-| Pixel 6 Pro | raven | ✅ Supported |
+| Pixel 6 | oriole | Extended support only |
+| Pixel 6 Pro | raven | Extended support only |
 | Pixel 6a | bluejay | ✅ Supported |
 | Pixel 7 | panther | ✅ Supported |
 | Pixel 7 Pro | cheetah | ✅ Supported |
@@ -41,6 +41,8 @@ GrapheneOS is a privacy-focused Android fork developed by Daniel Micay and contr
 | Pixel 9 Pro Fold | comet | ✅ Supported |
 | Pixel Fold | felix | ✅ Supported |
 | Pixel Tablet | tangorpro | ✅ Supported |
+
+Pixel 6 and 6 Pro receive temporary extended support after their normal security support ended. Check the [official supported-devices FAQ](https://grapheneos.org/faq#device-support) before choosing a phone; for a model-by-model overview, see this [independent device guide](https://secure-os.org/articles/grapheneos-supported-devices/) (contains affiliate links).
 
 ---
 
